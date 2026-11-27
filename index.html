@@ -2,13 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<title>Dinu Georgian Sebastian — Automation &amp; IoT Developer · CV</title>
-<meta name="description" content="CV of Dinu Georgian Sebastian — automation & IoT developer from Constanța, Romania. SCADA, sensors, Python, SQL and C. A greenhouse monitoring system running 24/7 on a Raspberry Pi 5, and a minimal Git implemented from scratch in C.">
-<meta property="og:title" content="Dinu Georgian Sebastian — Automation & IoT Developer">
-<meta property="og:description" content="SCADA · IoT · Python · SQL · C. A smart greenhouse running 24/7 on a Raspberry Pi 5, and a minimal Git written from scratch in C.">
+<meta name="theme-color" content="#070b12">
+<title>Dinu Georgian Sebastian — Cyber Security Engineer (OT / SCADA)</title>
+<meta name="description" content="Dinu Georgian Sebastian — Cyber Security Engineer at RAJA SA, Constanța, specialised in OT / SCADA security for water infrastructure. CrowdStrike Falcon, OT asset visibility, Zabbix monitoring, Purdue model and IEC 62443.">
+<meta property="og:title" content="Dinu Georgian Sebastian — Cyber Security Engineer (OT)">
+<meta property="og:description" content="Defending water-utility OT / SCADA at RAJA SA: CrowdStrike Falcon, OT asset visibility, monitoring, segmentation. Builder of deepscan, mygit and GreenHouse Monitor.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="assets/photo.jpg">
 
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,35 +19,32 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bg-fx" aria-hidden="true"><span class="glow g1"></span><span class="glow g2"></span></div>
 
 <!-- ── SVG icon sprite ── -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M12 21s-6.5-5.4-6.5-10.3A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.7C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.3"/>
-    </symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/>
-    </symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M6 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 5.7 2 2 0 0 1 6 3.5z"/>
-    </symbol>
-    <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M9.5 14.5l5-5"/><path d="M11 7l1.8-1.8a4 4 0 0 1 5.7 5.7L16.7 12.7"/><path d="M13 17l-1.8 1.8a4 4 0 0 1-5.7-5.7L7.3 11.3"/>
-    </symbol>
-    <symbol id="i-git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="6.5" cy="6" r="2.3"/><circle cx="6.5" cy="18" r="2.3"/><circle cx="17.5" cy="9" r="2.3"/>
-      <path d="M6.5 8.3v7.4"/><path d="M15.4 10.4c-2.4 1.6-6 1.4-7.6 4"/>
-    </symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.6 2.4 3.9 5.3 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.3-3.9-8.5s1.3-6.1 3.9-8.5z"/>
-    </symbol>
-    <symbol id="i-print" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M7 8V3.5h10V8"/><rect x="4" y="8" width="16" height="9" rx="2"/><rect x="7" y="14" width="10" height="6.5" rx="1"/>
-    </symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M7 17L17 7"/><path d="M9 7h8v8"/>
-    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.4-6.5-10.3A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.7C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16"/><path d="M8 7.5v.01"/><path d="M12 16v-3.2a2.3 2.3 0 0 1 4.6 0V16"/><path d="M12 10.5V16"/></symbol>
+    <symbol id="i-git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6" r="2.3"/><circle cx="6.5" cy="18" r="2.3"/><circle cx="17.5" cy="9" r="2.3"/><path d="M6.5 8.3v7.4"/><path d="M15.4 10.4c-2.4 1.6-6 1.4-7.6 4"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="M7.5 9.5L12 14l4.5-4.5"/><path d="M4.5 16.5v2a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-falcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7c4 0 7 1.5 9 4 2-2.5 5-4 9-4-1 4-4 6.5-7 7l-2 5-2-5c-3-.5-6-3-7-7z"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20.5V10l5 3V10l5 3V10l5 3V4h3v16.5z"/><path d="M7 17h2M12 17h2M17 17h1"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></symbol>
+    <symbol id="i-net" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 4l-3 16"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3l7.5-7.5"/><path d="M14.5 6.5a4 4 0 0 1 5-3l-2.5 2.5.5 2 2 .5 2.5-2.5a4 4 0 0 1-3 5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5s6 6.4 6 10.7a6 6 0 0 1-12 0C6 9.9 12 3.5 12 3.5z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/><path d="M8 10.5h5M10.5 8v5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19l7-7"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21l5-2.5 5 2.5-1.5-7.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></symbol>
   </defs>
 </svg>
 
@@ -56,371 +55,445 @@
       <span class="brand-tick" aria-hidden="true"></span>
       DINU GEORGIAN <em>SEBASTIAN</em>
     </a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#profile">Profile</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Sections">
+      <a href="#role">Current role</a>
+      <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
-      <a href="#project">Featured</a>
+      <a href="#projects">Projects</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
-      <a href="projects.html">Projects</a>
-      <a href="side-jobs.html">Side jobs</a>
       <button class="btn-print" data-print title="Print this page or save it as a PDF CV">
-        <svg class="icon icon-sm"><use href="#i-print"/></svg> Print CV
+        <svg class="icon-sm"><use href="#i-print"/></svg> CV
       </button>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <div class="wrap" id="top">
 
-  <!-- ── Masthead ── -->
-  <section class="masthead">
-    <div class="avail"><span class="avail-dot"></span> available for entry-level &amp; internship roles</div>
-    <h1>Dinu Georgian<br><span>Sebastian</span></h1>
-    <p class="role">
-      <strong>Automation &amp; IoT Developer</strong> — I build systems that monitor the
-      physical world: sensors and industrial data on one end, clean software and dashboards
-      on the other.
-    </p>
-    <div class="mast-meta">
-      <span><svg class="icon icon-sm"><use href="#i-pin"/></svg> Constanța, Romania</span>
-      <span><svg class="icon icon-sm"><use href="#i-mail"/></svg> dinugeorgiansebastian@gmail.com</span>
-      <span><svg class="icon icon-sm"><use href="#i-link"/></svg> linkedin.com/in/dinu-georgian-sebastian</span>
+  <!-- ══ Hero ══ -->
+  <section class="hero">
+    <div>
+      <div class="status reveal"><span class="live-dot"></span> On duty <b>· RAJA SA · OT SOC</b></div>
+      <h1 class="reveal" style="--i:1">Dinu Georgian<br><span class="grad">Sebastian</span></h1>
+      <p class="title reveal" style="--i:2" aria-label="Cyber Security Engineer, OT and SCADA security">
+        <span class="prompt">&gt;_</span> <span class="typed" data-words="Cyber Security Engineer|OT / SCADA security|Endpoint defence · CrowdStrike Falcon|Purdue model · IEC 62443|Protecting water infrastructure">Cyber Security Engineer</span><span class="caret" aria-hidden="true"></span>
+      </p>
+      <p class="pitch reveal" style="--i:3">
+        <strong>Cyber Security Engineer at RAJA SA</strong>, Constanța's water and wastewater
+        utility, focused on the <strong>OT side</strong>: securing the SCADA servers,
+        historians and engineering workstations that run water treatment, pumping and
+        distribution. I started on that same SCADA floor as an intern in 2023.
+      </p>
+      <div class="hero-actions reveal" style="--i:4">
+        <a class="btn-solid" href="#contact"><svg class="icon-sm"><use href="#i-mail"/></svg> Get in touch</a>
+        <button class="btn-ghost" data-print><svg class="icon-sm"><use href="#i-print"/></svg> Download CV</button>
+        <a class="btn-ghost" href="https://github.com/SebastianGeorgian" target="_blank" rel="noopener"><svg class="icon-sm"><use href="#i-git"/></svg> GitHub</a>
+      </div>
+      <div class="hero-meta reveal" style="--i:5">
+        <span><svg class="icon-sm"><use href="#i-pin"/></svg> Constanța, Romania</span>
+        <a href="mailto:dinugeorgiansebastian@gmail.com"><svg class="icon-sm"><use href="#i-mail"/></svg> dinugeorgiansebastian@gmail.com</a>
+        <a href="https://www.linkedin.com/in/dinu-georgian-sebastian-36490a208/" target="_blank" rel="noopener"><svg class="icon-sm"><use href="#i-link"/></svg> LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" style="--i:2" aria-hidden="true">
+      <div class="orbit"></div>
+      <div class="orbit o2"></div>
+      <div class="portrait"><img src="assets/photo.jpg" alt=""></div>
+      <span class="chip c1"><svg class="icon-sm"><use href="#i-factory"/></svg> OT / SCADA</span>
+      <span class="chip c2"><svg class="icon-sm"><use href="#i-falcon"/></svg> CrowdStrike Falcon</span>
+      <span class="chip c3"><svg class="icon-sm"><use href="#i-shield"/></svg> IEC 62443</span>
     </div>
   </section>
 
-  <!-- ── CV grid ── -->
-  <div class="cv-grid">
+  <!-- KPI strip -->
+  <div class="kpis reveal" role="list">
+    <div class="kpi" role="listitem"><div class="num"><span data-count="24">24</span><span class="u">/7</span></div><div class="lbl">critical water infrastructure under watch</div></div>
+    <div class="kpi" role="listitem"><div class="num"><span data-count="4">4</span></div><div class="lbl">CrowdStrike Falcon modules in daily use</div></div>
+    <div class="kpi" role="listitem"><div class="num"><span data-count="5">5</span><span class="u">+</span></div><div class="lbl">industrial protocols: Modbus, DNP3, IEC 104, OPC UA, EtherNet/IP</div></div>
+    <div class="kpi" role="listitem"><div class="num"><span data-count="3">3</span></div><div class="lbl">own tools built and published on GitHub</div></div>
+  </div>
 
-    <!-- ── Rail ── -->
-    <aside class="rail">
+  <main id="main">
 
-      <div class="rail-card photo-card">
-        <img class="photo" src="assets/photo.jpg" alt="Portrait of Dinu Georgian Sebastian">
-        <div class="photo-name">Dinu Georgian Sebastian</div>
+  <!-- ══ Current role ══ -->
+  <section class="section" id="role">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Now</span>
+        <h2>Current role</h2>
+      </div>
+      <p>From SCADA intern in 2023 to defending the same systems. Here's what the job involves.</p>
+    </div>
+
+    <article class="card role-card reveal">
+      <div class="role-top">
+        <h3>Cyber Security Engineer <small>RAJA SA · water supply &amp; wastewater · Constanța</small></h3>
+        <span class="badge"><span class="live-dot"></span> Aug 2026 — present</span>
+      </div>
+      <div class="role-body">
+        <div class="role-duties">
+          <p>Part of the security team, specialised on the <strong>operational technology</strong>
+          side: the control systems behind drinking-water treatment, pumping stations,
+          the distribution network and wastewater plants.</p>
+
+          <div class="duty">
+            <span class="ic"><svg class="icon"><use href="#i-falcon"/></svg></span>
+            <div><h4>Endpoint protection on OT assets</h4>
+            <p>Deploy and run <strong>CrowdStrike Falcon</strong> on OT workstations, SCADA servers and
+            historians. I organise sensors into host groups by network zone, tune prevention policies
+            for systems that can't be rebooted, and triage detections.</p></div>
+          </div>
+          <div class="duty">
+            <span class="ic"><svg class="icon"><use href="#i-eye"/></svg></span>
+            <div><h4>OT asset visibility</h4>
+            <p>Inventory and monitoring of industrial devices with <strong>xIoT</strong> for OT;
+            IT endpoints covered by <strong>Microsoft Defender for Business</strong>.
+            Preparing the <strong>Claroty</strong> rollout.</p></div>
+          </div>
+          <div class="duty">
+            <span class="ic"><svg class="icon"><use href="#i-pulse"/></svg></span>
+            <div><h4>SCADA infrastructure monitoring</h4>
+            <p>Integrating <strong>Zabbix</strong> to get one overview of SCADA servers, network gear
+            and services. I wrote the implementation procedure.</p></div>
+          </div>
+          <div class="duty">
+            <span class="ic"><svg class="icon"><use href="#i-layers"/></svg></span>
+            <div><h4>Segmentation &amp; architecture</h4>
+            <p>Mapping assets to the <strong>Purdue model</strong> and
+            <strong>IEC 62443 zones &amp; conduits</strong>, reviewing IT/OT boundaries,
+            remote access and DMZ flows.</p></div>
+          </div>
+        </div>
+
+        <aside class="role-side">
+          <h4>Where I work: Purdue levels</h4>
+          <div class="purdue">
+            <div class="lvl"><b>L4–5</b> Enterprise IT <span class="sh">Defender</span></div>
+            <div class="lvl dmz"><b>L3.5</b> IT/OT DMZ <span class="sh">conduits</span></div>
+            <div class="lvl ot"><b>L3</b> Ops · historians <span class="sh">Falcon</span></div>
+            <div class="lvl ot"><b>L2</b> SCADA · HMI · EWS <span class="sh">Falcon · Zabbix</span></div>
+            <div class="lvl ot"><b>L1</b> PLC · RTU <span class="sh">xIoT</span></div>
+            <div class="lvl ot"><b>L0</b> Pumps · sensors <span class="sh">process</span></div>
+          </div>
+          <h4>Stack</h4>
+          <div class="tags">
+            <span class="tag hi">CrowdStrike Falcon</span><span class="tag hi">xIoT</span>
+            <span class="tag">Zabbix</span><span class="tag">Defender for Business</span>
+            <span class="tag plan">Claroty</span>
+          </div>
+        </aside>
+      </div>
+    </article>
+  </section>
+
+  <!-- ══ Skills ══ -->
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Toolkit</span>
+        <h2>Security skills</h2>
+      </div>
+      <p>Grouped by what I use them for. Teal = what I use most.</p>
+    </div>
+
+    <div class="skills">
+      <article class="card lift skill-card feature reveal">
+        <div class="head">
+          <span class="ic"><svg class="icon"><use href="#i-falcon"/></svg></span>
+          <h3>CrowdStrike Falcon <small>EDR · daily driver</small></h3>
+        </div>
+        <div class="modules">
+          <div class="module"><b>Insight EDR &amp; detections</b><span>Triage of detections and incidents, process trees, Event Search hunting across hosts.</span></div>
+          <div class="module"><b>Prevention policies &amp; host groups</b><span>Sensor deployment, host groups per network zone, OT-safe prevention and update policies.</span></div>
+          <div class="module"><b>Real Time Response</b><span>Remote shell for investigation, evidence collection and containment.</span></div>
+          <div class="module"><b>Falcon Discover / Exposure</b><span>Asset inventory, unmanaged devices, applications and vulnerability exposure.</span></div>
+        </div>
+      </article>
+
+      <article class="card lift skill-card reveal" style="--i:1">
+        <div class="head">
+          <span class="ic"><svg class="icon"><use href="#i-factory"/></svg></span>
+          <h3>OT / ICS security <small>specialisation</small></h3>
+        </div>
+        <div class="tags">
+          <span class="tag hi">SCADA</span><span class="tag hi">PLC · RTU · HMI</span>
+          <span class="tag hi">Purdue model</span><span class="tag hi">IEC 62443</span>
+          <span class="tag">Historians</span><span class="tag">EWS</span>
+          <span class="tag">Modbus</span><span class="tag">DNP3</span>
+          <span class="tag">IEC 60870-5-104</span><span class="tag">OPC UA</span>
+          <span class="tag">EtherNet/IP</span><span class="tag">Water / wastewater process</span>
+        </div>
+      </article>
+
+      <article class="card lift skill-card reveal" style="--i:2">
+        <div class="head">
+          <span class="ic"><svg class="icon"><use href="#i-pulse"/></svg></span>
+          <h3>SOC &amp; monitoring <small>detect · respond</small></h3>
+        </div>
+        <div class="tags">
+          <span class="tag hi">Incident triage</span><span class="tag hi">Zabbix</span>
+          <span class="tag hi">xIoT</span><span class="tag">Defender for Business</span>
+          <span class="tag">Log analysis</span><span class="tag">Threat hunting</span>
+          <span class="tag">MITRE ATT&amp;CK for ICS</span><span class="tag plan">Claroty</span>
+        </div>
+      </article>
+
+      <article class="card lift skill-card reveal" style="--i:3">
+        <div class="head">
+          <span class="ic"><svg class="icon"><use href="#i-net"/></svg></span>
+          <h3>Network &amp; security tools <small>analyse · verify</small></h3>
+        </div>
+        <div class="tags">
+          <span class="tag hi">Wireshark</span><span class="tag hi">Nmap</span>
+          <span class="tag">TCP/IP · subnetting</span><span class="tag">VLANs</span>
+          <span class="tag">Firewalls · DMZ</span><span class="tag">Remote access</span>
+          <span class="tag hi">Linux</span><span class="tag">systemd</span>
+        </div>
+      </article>
+
+      <article class="card lift skill-card reveal" style="--i:4">
+        <div class="head">
+          <span class="ic"><svg class="icon"><use href="#i-wrench"/></svg></span>
+          <h3>My own tools <small>built from scratch</small></h3>
+        </div>
+        <div class="tool-list">
+          <a class="tool-item" href="https://github.com/SebastianGeorgian/deepscan" target="_blank" rel="noopener"><div><b>deepscan</b><span>file forensics: stego, macros, hidden data</span></div><svg class="icon-sm"><use href="#i-arrow"/></svg></a>
+          <a class="tool-item" href="https://github.com/SebastianGeorgian/mygit" target="_blank" rel="noopener"><div><b>mygit</b><span>Git in C11, own SHA-256</span></div><svg class="icon-sm"><use href="#i-arrow"/></svg></a>
+          <a class="tool-item" href="https://github.com/SebastianGeorgian/GreenHouseMD" target="_blank" rel="noopener"><div><b>GreenHouse Monitor</b><span>IoT sensors → dashboard → alerts</span></div><svg class="icon-sm"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="card lift skill-card reveal" style="--i:5">
+        <div class="head">
+          <span class="ic"><svg class="icon"><use href="#i-code"/></svg></span>
+          <h3>Programming <small>automate everything</small></h3>
+        </div>
+        <div class="tags">
+          <span class="tag hi">Python</span><span class="tag hi">C</span>
+          <span class="tag hi">SQL</span><span class="tag">Bash</span>
+          <span class="tag">C++</span><span class="tag">JavaScript</span>
+          <span class="tag">Flask</span><span class="tag">PostgreSQL</span><span class="tag">Git</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ══ Experience ══ -->
+  <section class="section" id="experience">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Career</span>
+        <h2>Experience</h2>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <span class="tl-fill" aria-hidden="true"></span>
+
+      <div class="tl-item current reveal">
+        <article class="card tl-card">
+          <div class="tl-head">
+            <h3>Cyber Security Engineer <span class="at">·</span> <span class="org">RAJA SA</span></h3>
+            <span class="when">11 AUG 2026 — <span class="now">PRESENT</span></span>
+          </div>
+          <div class="meta">Constanța · on-site · full-time · OT / SCADA security</div>
+          <ul class="bullets">
+            <li>Protect the utility's <strong>OT environment</strong> (SCADA servers, historians, engineering workstations) with <strong>CrowdStrike Falcon</strong>.</li>
+            <li>Organise sensors by network zone, tune <strong>OT-safe prevention policies</strong>, triage detections and investigate with <strong>Real Time Response</strong>.</li>
+            <li>Industrial asset visibility with <strong>xIoT</strong>; <strong>Zabbix</strong> integration for a single SCADA infrastructure overview.</li>
+            <li>Segmentation reviews based on the <strong>Purdue model / IEC 62443</strong>; preparing the <strong>Claroty</strong> deployment.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag hi">CrowdStrike</span><span class="tag hi">OT security</span><span class="tag">xIoT</span><span class="tag">Zabbix</span><span class="tag">IEC 62443</span>
+          </div>
+        </article>
       </div>
 
-      <div class="rail-card">
-        <h3>Contact</h3>
-        <div class="c-row"><svg class="icon icon-sm"><use href="#i-pin"/></svg><b>Constanța, Romania</b></div>
-        <div class="c-row"><svg class="icon icon-sm"><use href="#i-mail"/></svg><a href="mailto:dinugeorgiansebastian@gmail.com">dinugeorgiansebastian@gmail.com</a></div>
-        <div class="c-row"><svg class="icon icon-sm"><use href="#i-link"/></svg><a href="https://www.linkedin.com/in/dinu-georgian-sebastian-36490a208/" target="_blank" rel="noopener">LinkedIn</a></div>
-        <div class="c-row"><svg class="icon icon-sm"><use href="#i-git"/></svg><a href="https://github.com/SebastianGeorgian" target="_blank" rel="noopener">GitHub</a></div>
-      </div>
-
-      <div class="rail-card">
-        <h3>Skills</h3>
-        <div class="skill-group">
-          <h4>Programming</h4>
-          <div class="tags">
-            <span class="tag hi">C</span><span class="tag hi">Python</span>
-            <span class="tag hi">SQL</span><span class="tag">C++</span>
-            <span class="tag">JavaScript</span>
+      <div class="tl-item reveal">
+        <article class="card tl-card">
+          <div class="tl-head">
+            <h3>Software Developer <span class="at">·</span> <span class="org">Freelance</span></h3>
+            <span class="when">OCT 2025 — <span class="now">PRESENT</span></span>
           </div>
-        </div>
-        <div class="skill-group">
-          <h4>Backend &amp; data</h4>
-          <div class="tags">
-            <span class="tag">Flask</span><span class="tag">PostgreSQL</span>
-            <span class="tag">REST APIs</span><span class="tag">NoSQL</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h4>Systems</h4>
-          <div class="tags">
-            <span class="tag">Linux</span><span class="tag">systemd</span>
-            <span class="tag hi">Raspberry Pi</span><span class="tag">GPIO · SPI</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h4>Industrial</h4>
-          <div class="tags">
-            <span class="tag hi">SCADA</span><span class="tag">PLC</span>
-            <span class="tag">Sensors</span><span class="tag">Instrumentation</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h4>Tools</h4>
-          <div class="tags">
-            <span class="tag">Git</span><span class="tag">Adobe Premiere Pro</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="rail-card">
-        <h3>Languages</h3>
-        <div class="lang-row">Romanian <span>native</span></div>
-        <div class="lang-row">English <span>professional</span></div>
-      </div>
-
-      <button class="btn-print" data-print>
-        <svg class="icon icon-sm"><use href="#i-print"/></svg> Print / Save as PDF
-      </button>
-    </aside>
-
-    <main class="main">
-
-      <!-- Profile -->
-      <section id="profile" class="cv-section reveal">
-        <div class="sec-head"><h2>Profile</h2><div class="rule"></div></div>
-        <div class="profile">
-          <p>
-            <strong>Mathematics &amp; Informatics graduate</strong> (Ovidius University of
-            Constanța, 2025), with a first year of Electrical Engineering at Politehnica
-            Bucharest — the reason I'm equally comfortable with a multimeter and a debugger.
-          </p>
-          <p>
-            I've worked hands-on with <strong>SCADA and PLC systems</strong> at Constanța's water
-            utility and with SQL/NoSQL data as an analyst at World Vision. For my bachelor's
-            thesis I designed and built a complete <strong>greenhouse monitoring system</strong> —
-            hardware, database, backend, dashboard and alerting — running 24/7 as Linux
-            services. Since then I've been working closer to the metal: <strong>mygit</strong>,
-            a subset of Git written from scratch in C, with its own SHA-256 and binary
-            formats. I'm looking for a team where software meets real hardware.
-          </p>
-        </div>
-      </section>
-
-      <!-- Experience -->
-      <section id="experience" class="cv-section reveal">
-        <div class="sec-head"><h2>Experience</h2><div class="rule"></div></div>
-
-        <article class="entry">
-          <h3>Software Developer <span class="at">·</span> <span class="org">Freelance / Self-employed</span></h3>
-          <div class="when">OCT 2025 — <span class="now">NOW</span></div>
-          <div class="meta">Constanța · remote</div>
-          <ul>
-            <li>Independent software work; currently building and documenting a <strong>full-stack IoT monitoring platform</strong> end-to-end (featured below).</li>
-            <!-- TODO: add 1–2 bullets about concrete freelance work: what you delivered, for whom, with what stack -->
+          <div class="meta">Constanța · remote · side work</div>
+          <ul class="bullets">
+            <li>Independent software work: Python tooling, Linux services and full-stack <strong>IoT monitoring</strong> builds.</li>
+            <li>Built and published security and systems tools, including <strong>deepscan</strong>, a file-forensics scanner.</li>
           </ul>
         </article>
+      </div>
 
-        <article class="entry">
-          <h3>Analyst <span class="at">·</span> <span class="org">World Vision Romania</span></h3>
-          <div class="when">MAR 2024 — DEC 2024</div>
+      <div class="tl-item reveal">
+        <article class="card tl-card">
+          <div class="tl-head">
+            <h3>Analyst <span class="at">·</span> <span class="org">World Vision Romania</span></h3>
+            <span class="when">MAR 2024 — DEC 2024</span>
+          </div>
           <div class="meta">Constanța · on-site · full-time</div>
-          <ul>
-            <li>Managed and queried <strong>SQL and NoSQL databases</strong> supporting the organisation's global campaigns and programs.</li>
+          <ul class="bullets">
+            <li>Managed and queried <strong>SQL and NoSQL databases</strong> supporting global campaigns and programs.</li>
             <li>Prepared recurring <strong>reports and data extracts</strong> for program teams.</li>
             <li>Produced <strong>multimedia content</strong> in Adobe Premiere Pro for campaign communication.</li>
           </ul>
         </article>
+      </div>
 
-        <article class="entry">
-          <h3>SCADA Intern <span class="at">·</span> <span class="org">RAJA SA — Constanța water utility</span></h3>
-          <div class="when">JUN 2023 — JUL 2023</div>
+      <div class="tl-item reveal">
+        <article class="card tl-card">
+          <div class="tl-head">
+            <h3>SCADA Intern <span class="at">·</span> <span class="org">RAJA SA</span></h3>
+            <span class="when">JUN 2023 — JUL 2023</span>
+          </div>
           <div class="meta">Constanța · on-site · internship</div>
-          <ul>
-            <li>Hands-on with <strong>SCADA systems</strong> monitoring water treatment and distribution: flow rates, pressure, reservoir levels, pump temperatures.</li>
+          <ul class="bullets">
+            <li>Hands-on with <strong>SCADA systems</strong> monitoring treatment and distribution: flow, pressure, reservoir levels, pump temperatures.</li>
             <li>Studied <strong>PLC ↔ SCADA communication</strong> for process monitoring and automation.</li>
-            <li>Assisted with <strong>data-acquisition workflows</strong> and automated export of operational data for daily analysis.</li>
-            <li>Field visits to chlorination stations (Negru Vodă, Pelinu) for troubleshooting and maintenance procedures.</li>
+            <li>Helped automate <strong>data acquisition and export</strong> of operational data for daily analysis.</li>
+            <li>Field visits to chlorination stations (Negru Vodă, Pelinu) for troubleshooting and maintenance.</li>
           </ul>
         </article>
+      </div>
+    </div>
+    <p class="side-note reveal">// hospitality &amp; seasonal work that paid for my degree → <a href="side-jobs.html">side jobs</a></p>
+  </section>
 
-        <div class="slot-row">// hospitality &amp; seasonal work is listed separately → <a href="side-jobs.html">side jobs</a></div>
-      </section>
+  <!-- ══ Projects ══ -->
+  <section class="section" id="projects">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Built by me</span>
+        <h2>Projects</h2>
+      </div>
+      <p>Tools I designed, wrote and documented myself. Full write-ups on the <a href="projects.html">projects page</a>.</p>
+    </div>
 
-      <!-- Featured projects -->
-      <section id="project" class="cv-section reveal">
-        <div class="sec-head"><h2>Featured projects</h2><div class="rule"></div></div>
-
-        <div class="project-panel">
-          <div class="project-head">
-            <h3>Greenhouse <span>Monitor</span></h3>
-            <span class="project-kicker">bachelor's thesis · runs 24/7</span>
-          </div>
-
-          <p class="desc">
-            A smart greenhouse that watches itself: <strong>six sensor types</strong> wired to a
-            Raspberry Pi 5 feed a PostgreSQL database; a secured Flask dashboard renders live
-            charts and heatmaps; a local TFT screen shows conditions at a glance — and when
-            flame or gas is detected, the buzzer fires and a <strong>Telegram alert</strong>
-            reaches my phone within seconds.
-          </p>
-
-          <div class="stats">
-            <span class="stat"><b>6</b> sensor types</span>
-            <span class="stat"><b>10 Hz</b> sampling + debounce</span>
-            <span class="stat"><b>6-min</b> climate aggregation</span>
-            <span class="stat"><b>5 s</b> alert polling</span>
-            <span class="stat"><b>24/7</b> systemd auto-restart</span>
-          </div>
-
-          <figure class="figure" role="img" aria-label="System architecture: five field sensors feed a Raspberry Pi 5, which writes to PostgreSQL; the database serves a Flask web dashboard, a TFT display and a Telegram alert engine.">
-            <svg class="diagram" viewBox="0 0 760 240" xmlns="http://www.w3.org/2000/svg">
-              <!-- drafting corner ticks -->
-              <path class="tick" d="M6 18 V6 H18"/>
-              <path class="tick" d="M742 6 H754 V18"/>
-              <path class="tick" d="M6 222 V234 H18"/>
-              <path class="tick" d="M742 234 H754 V222"/>
-
-              <!-- field sensors -->
-              <text x="14" y="24" class="t-tag">FIELD</text>
-              <rect x="14" y="34"  width="120" height="30" class="node"/><text x="26" y="53" class="t-title">DHT11</text><text x="82" y="53" class="t-sub">t° / RH</text>
-              <rect x="14" y="72"  width="120" height="30" class="node"/><text x="26" y="91" class="t-title">RAIN</text>
-              <rect x="14" y="110" width="120" height="30" class="node"/><text x="26" y="129" class="t-title">FLAME</text>
-              <rect x="14" y="148" width="120" height="30" class="node"/><text x="26" y="167" class="t-title">MQ-6</text><text x="72" y="167" class="t-sub">gas</text>
-              <rect x="14" y="186" width="120" height="30" class="node"/><text x="26" y="205" class="t-title">SOIL</text><text x="66" y="205" class="t-sub">moisture</text>
-
-              <!-- wires to Pi -->
-              <path class="flow" d="M134 49  C 168 49,  172 96, 206 108"/>
-              <path class="flow" d="M134 87  C 168 87,  172 108, 206 118"/>
-              <path class="flow" d="M134 125 C 168 125, 172 128, 206 128"/>
-              <path class="flow" d="M134 163 C 168 163, 172 148, 206 138"/>
-              <path class="flow" d="M134 201 C 168 201, 172 160, 206 148"/>
-
-              <!-- Raspberry Pi -->
-              <text x="208" y="24" class="t-tag">EDGE</text>
-              <rect x="206" y="88" width="150" height="80" class="node node-hi"/>
-              <circle cx="222" cy="104" r="3.5" class="pin"/>
-              <text x="232" y="108" class="t-title">RASPBERRY PI 5</text>
-              <text x="220" y="128" class="t-sub">GPIO · debounce 10 Hz</text>
-              <text x="220" y="142" class="t-sub">6-min averaging</text>
-              <text x="220" y="156" class="t-sub">buzzer patterns (SOS)</text>
-
-              <!-- Pi -> DB -->
-              <path class="flow" d="M356 128 C 388 128, 392 128, 424 128"/>
-              <text x="366" y="118" class="t-sub">INSERT</text>
-
-              <!-- PostgreSQL -->
-              <text x="426" y="24" class="t-tag">STORE</text>
-              <rect x="424" y="98" width="140" height="60" class="node node-hi"/>
-              <text x="440" y="122" class="t-title">POSTGRESQL</text>
-              <text x="440" y="140" class="t-sub">sensor_readings</text>
-
-              <!-- DB -> outputs -->
-              <path class="flow" d="M564 112 C 598 108, 602 62,  636 54"/>
-              <path class="flow" d="M564 128 C 598 128, 602 128, 636 128"/>
-              <path class="flow" d="M564 144 C 598 148, 602 196, 636 204"/>
-
-              <!-- outputs -->
-              <text x="638" y="24" class="t-tag">OUT</text>
-              <rect x="636" y="34" width="112" height="44" class="node"/>
-              <text x="648" y="52" class="t-title">FLASK</text>
-              <text x="648" y="67" class="t-sub">web dashboard</text>
-
-              <rect x="636" y="108" width="112" height="44" class="node"/>
-              <text x="648" y="126" class="t-title">TFT ST7735</text>
-              <text x="648" y="141" class="t-sub">local display</text>
-
-              <rect x="636" y="182" width="112" height="44" class="node"/>
-              <text x="648" y="200" class="t-title">TELEGRAM</text>
-              <text x="648" y="215" class="t-sub">fire / gas alerts</text>
-            </svg>
-            <figcaption class="figcaption">
-              <span><b>FIG. 01</b> — system architecture</span>
-              <span>auth · rate limiting · connection pooling · gunicorn + systemd</span>
-            </figcaption>
-          </figure>
-
-          <div class="project-foot">
-            <a class="btn-ghost" href="projects.html#greenhouse">Full write-up <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
-            <!-- TODO: replace # with your real GitHub repo URL once the project is pushed -->
-            <a class="btn-ghost" href="https://github.com/SebastianGeorgian" target="_blank" rel="noopener" title="Repo link coming — points to the profile for now">Source on GitHub <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
-          </div>
+    <div class="projects">
+      <article class="card lift proj reveal">
+        <div class="top">
+          <span class="ic"><svg class="icon"><use href="#i-search"/></svg></span>
+          <span class="kind sec">security tool</span>
         </div>
-
-        <!-- Second project: mygit -->
-        <div class="project-panel">
-          <div class="project-head">
-            <h3>mygit <span>— Git, from scratch</span></h3>
-            <span class="project-kicker">systems programming · C11</span>
-          </div>
-
-          <p class="desc">
-            A working subset of Git in <strong>C11 with no external libraries</strong> —
-            <code style="font-family:var(--font-mono);font-size:13px;color:var(--brass);">init · add · commit · log · status · checkout</code>.
-            Not a wrapper around the real thing: it implements the same model — a
-            <strong>content-addressable object store</strong> keyed by SHA-256 (also written
-            from scratch), a binary staging area, and refs — so <code style="font-family:var(--font-mono);font-size:13px;color:var(--brass);">checkout</code>
-            genuinely rebuilds any snapshot from hashes alone.
-          </p>
-
-          <div class="stats">
-            <span class="stat"><b>6</b> commands</span>
-            <span class="stat"><b>~1.4k</b> lines of C</span>
-            <span class="stat"><b>0</b> dependencies</span>
-            <span class="stat"><b>SHA-256</b> hand-written</span>
-            <span class="stat"><b>14</b> test scenarios</span>
-            <span class="stat"><b>ASan + UBSan</b> clean</span>
-          </div>
-
-          <div class="tags" style="margin-top:6px;">
-            <span class="tag hi">C11</span><span class="tag">POSIX I/O</span>
-            <span class="tag">binary serialization</span><span class="tag">SHA-256</span>
-            <span class="tag">recursive tree building</span><span class="tag">CI</span>
-          </div>
-
-          <div class="project-foot">
-            <a class="btn-ghost" href="projects.html#mygit">Full write-up <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
-            <a class="btn-ghost" href="https://github.com/SebastianGeorgian" target="_blank" rel="noopener" title="Repo link coming — points to the profile for now">Source on GitHub <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
-          </div>
+        <h3>deepscan</h3>
+        <p>A terminal tool that inspects files for <strong>hidden, embedded or misleading content</strong> without opening them:
+        steganography, appended payloads, Office macros, PDF JavaScript, RTL filename tricks, invisible Unicode, secrets in strings.
+        Ranks findings by severity, exports HTML/JSON reports, optional VirusTotal hash lookup.</p>
+        <div class="stats">
+          <span class="stat"><b>1</b> file · stdlib only</span>
+          <span class="stat"><b>9</b> check areas</span>
+          <span class="stat"><b>23</b> test samples</span>
         </div>
-      </section>
+        <div class="links">
+          <a class="btn-ghost" href="projects.html#deepscan">Write-up <svg class="icon-sm"><use href="#i-arrow"/></svg></a>
+          <a class="btn-ghost" href="https://github.com/SebastianGeorgian/deepscan" target="_blank" rel="noopener"><svg class="icon-sm"><use href="#i-git"/></svg> Source</a>
+        </div>
+      </article>
 
-      <!-- Education -->
-      <section id="education" class="cv-section reveal">
-        <div class="sec-head"><h2>Education</h2><div class="rule"></div></div>
+      <article class="card lift proj reveal" style="--i:1">
+        <div class="top">
+          <span class="ic"><svg class="icon"><use href="#i-leaf"/></svg></span>
+          <span class="kind">IoT · thesis</span>
+        </div>
+        <h3>GreenHouse Monitor</h3>
+        <p>Six sensor types on a <strong>Raspberry Pi 5</strong> feeding PostgreSQL, a secured Flask dashboard,
+        a TFT display and <strong>Telegram alerts</strong> for fire or gas. Runs 24/7 as systemd services.</p>
+        <div class="stats">
+          <span class="stat"><b>6</b> sensors</span>
+          <span class="stat"><b>5 s</b> alerting</span>
+          <span class="stat"><b>24/7</b> uptime</span>
+        </div>
+        <div class="links">
+          <a class="btn-ghost" href="projects.html#greenhouse">Write-up <svg class="icon-sm"><use href="#i-arrow"/></svg></a>
+          <a class="btn-ghost" href="https://github.com/SebastianGeorgian/GreenHouseMD" target="_blank" rel="noopener"><svg class="icon-sm"><use href="#i-git"/></svg> Source</a>
+        </div>
+      </article>
 
-        <article class="entry">
-          <h3>Mathematics &amp; Informatics <span class="at">·</span> <span class="org">Ovidius University of Constanța</span></h3>
-          <div class="when">2022 — 2025</div>
-          <ul>
-            <li>C++, OOP, databases, software engineering; bachelor's thesis: the <strong>GreenHouse Monitor</strong> system featured above.</li>
-          </ul>
+      <article class="card lift proj reveal" style="--i:2">
+        <div class="top">
+          <span class="ic"><svg class="icon"><use href="#i-git"/></svg></span>
+          <span class="kind">systems · C11</span>
+        </div>
+        <h3>mygit</h3>
+        <p>A working subset of Git in <strong>C11 with zero dependencies</strong>: content-addressable object
+        store, a hand-written SHA-256, binary index and refs. <code>checkout</code> rebuilds any snapshot from hashes alone.</p>
+        <div class="stats">
+          <span class="stat"><b>~1.4k</b> lines of C</span>
+          <span class="stat"><b>0</b> deps</span>
+          <span class="stat"><b>ASan</b> clean</span>
+        </div>
+        <div class="links">
+          <a class="btn-ghost" href="projects.html#mygit">Write-up <svg class="icon-sm"><use href="#i-arrow"/></svg></a>
+          <a class="btn-ghost" href="https://github.com/SebastianGeorgian/mygit" target="_blank" rel="noopener"><svg class="icon-sm"><use href="#i-git"/></svg> Source</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ══ Education ══ -->
+  <section class="section" id="education">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Learning</span>
+        <h2>Education &amp; certifications</h2>
+      </div>
+    </div>
+
+    <div class="edu-grid">
+      <div class="edu-col">
+        <article class="card edu reveal">
+          <h3>BSc Mathematics &amp; Informatics <span class="org">Ovidius University of Constanța</span></h3>
+          <span class="when">2022 — 2025</span>
+          <p>C++, OOP, databases, software engineering. Thesis: the GreenHouse Monitor IoT system.</p>
         </article>
-
-        <article class="entry">
-          <h3>Electrical Engineering <span class="at">·</span> <span class="org">Politehnica University of Bucharest</span></h3>
-          <div class="when">2020 — 2021</div>
-          <ul>
-            <li>Studies in mathematics, physics and engineering principles.</li>
-          </ul>
+        <article class="card edu reveal" style="--i:1">
+          <h3>Electrical Engineering <span class="org">Politehnica University of Bucharest</span></h3>
+          <span class="when">2020 — 2021</span>
+          <p>Mathematics, physics and engineering principles: why I'm as comfortable with a multimeter as with a debugger.</p>
         </article>
-      </section>
-
-      <!-- Extras -->
-      <section id="extras" class="cv-section reveal">
-        <div class="sec-head"><h2>Certifications &amp; courses</h2><div class="rule"></div></div>
-        <article class="entry">
-          <h3>Driving licence <span class="at">·</span> <span class="org">Category B</span></h3>
-        </article>
-        <!-- <div class="slot-row">// certifications next</div> -->
-      
-      </section>
-
-      <section class="cv-section reveal">
-        <div class="sec-head"><h2>Interests</h2><div class="rule"></div></div>
-        <div class="interests">
-          <span class="tag hi">Hardware tinkering</span>
-          <span class="tag">Linux</span>
-          <span class="tag">Cyber Security</span>
-        </div>
-      </section>
-
-      <!-- Contact band -->
-      <section id="contact" class="cv-section reveal">
-        <div class="contact-band">
-          <h2>Let's <span>talk.</span></h2>
-          <p>
-            Based in Constanța(open to relocate), open to entry-level and internship roles in automation, IoT
-            or backend development — on-site, hybrid or remote.
-          </p>
-          <div class="contact-actions">
-            <a class="btn-solid" href="mailto:dinugeorgiansebastian@gmail.com"><svg class="icon icon-sm"><use href="#i-mail"/></svg> dinugeorgiansebastian@gmail.com</a>
-            <a class="btn-ghost" href="https://www.linkedin.com/in/dinu-georgian-sebastian-36490a208/" target="_blank" rel="noopener">LinkedIn <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="edu-col">
+        <article class="card reveal" style="--i:1">
+          <div class="card-label">Certifications &amp; training</div>
+          <div class="cert-list">
+            <div class="cert"><svg class="icon ic"><use href="#i-net"/></svg><div><b>Cisco CCNA 200-301</b><span>networking fundamentals</span></div><span class="st prog">in progress</span></div>
+            <div class="cert"><svg class="icon ic"><use href="#i-shield"/></svg><div><b>CyDEx 2026</b><span>cyber defence exercise preparation</span></div><span class="st prog">in progress</span></div>
+            <div class="cert"><svg class="icon ic"><use href="#i-book"/></svg><div><b>IT &amp; OT security learning plan</b><span>SCADA · PLC · HMI · IEC 62443</span></div><span class="st prog">ongoing</span></div>
+            <div class="cert"><svg class="icon ic"><use href="#i-award"/></svg><div><b>Driving licence</b><span>category B</span></div><span class="st done">held</span></div>
           </div>
-        </div>
-      </section>
+        </article>
+        <article class="card reveal" style="--i:2">
+          <div class="card-label">Languages</div>
+          <div class="lang-row">Romanian <span>native</span></div>
+          <div class="lang-row">English <span>professional</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    </main>
-  </div>
+  <!-- ══ Contact ══ -->
+  <section class="section" id="contact">
+    <div class="contact-band reveal">
+      <span class="eyebrow">Contact</span>
+      <h2 style="margin-top:12px">Let's secure <span>what matters.</span></h2>
+      <p>Happy to talk OT security, SCADA defence, CrowdStrike, or anything I've built.
+      Based in Constanța, Romania.</p>
+      <div class="contact-actions">
+        <a class="btn-solid" href="mailto:dinugeorgiansebastian@gmail.com"><svg class="icon-sm"><use href="#i-mail"/></svg> dinugeorgiansebastian@gmail.com</a>
+        <a class="btn-ghost" href="https://www.linkedin.com/in/dinu-georgian-sebastian-36490a208/" target="_blank" rel="noopener"><svg class="icon-sm"><use href="#i-link"/></svg> LinkedIn</a>
+        <a class="btn-ghost" href="https://github.com/SebastianGeorgian" target="_blank" rel="noopener"><svg class="icon-sm"><use href="#i-git"/></svg> GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
 </div>
 
 <footer>
   <div class="foot-inner">
-    <span>© <span id="year">2026</span> Dinu Georgian Sebastian</span>
+    <span>© <span id="year">2026</span> Dinu Georgian Sebastian · Cyber Security Engineer (OT)</span>
     <span>hand-coded · html / css / js · no frameworks</span>
   </div>
 </footer>

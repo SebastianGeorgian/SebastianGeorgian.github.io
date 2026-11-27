@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#070b12">
 <title>Side jobs — Dinu Georgian Sebastian</title>
 <meta name="description" content="Work outside the field — cook, beachboy, waiter and barman on the Constanța coast (Crystal Lake, Blanco Beach, Seedoo, Rozmarine), plus a national census enumerator role — worked through and around university.">
 <meta property="og:title" content="Side jobs — Dinu Georgian Sebastian">
@@ -17,6 +18,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="bg-fx" aria-hidden="true"><span class="glow g1"></span><span class="glow g2"></span></div>
 
 <!-- ── SVG icon sprite ── -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -40,7 +42,8 @@
       <span class="brand-tick" aria-hidden="true"></span>
       DINU GEORGIAN <em>SEBASTIAN</em>
     </a>
-    <nav class="nav" aria-label="Pages">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Pages">
       <a href="index.html">Overview</a>
       <a href="projects.html">Projects</a>
       <a href="side-jobs.html" class="active" aria-current="page">Side jobs</a>
@@ -49,6 +52,7 @@
       </button>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <div class="wrap" id="top">
@@ -162,7 +166,7 @@
 
 <footer>
   <div class="foot-inner">
-    <span>© <span id="year">2026</span> Dinu Georgian Sebastian</span>
+    <span>© <span id="year">2026</span> Dinu Georgian Sebastian · Cyber Security Engineer (OT)</span>
     <span>hand-coded · html / css / js · no frameworks</span>
   </div>
 </footer>

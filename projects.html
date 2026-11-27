@@ -4,8 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Projects — Dinu Georgian Sebastian</title>
-<meta name="description" content="Projects by Dinu Georgian Sebastian — GreenHouse Monitor: six sensor types on a Raspberry Pi 5 with PostgreSQL, a Flask dashboard and Telegram alerts, running 24/7. mygit: a working subset of Git written from scratch in C11, with its own SHA-256.">
+<meta name="theme-color" content="#070b12">
+<title>Projects — Dinu Georgian Sebastian · Cyber Security Engineer (OT)</title>
+<meta name="description" content="Projects by Dinu Georgian Sebastian — deepscan: a file-forensics scanner for hidden, embedded and misleading content. GreenHouse Monitor: six sensor types on a Raspberry Pi 5 with PostgreSQL, a Flask dashboard and Telegram alerts, running 24/7. mygit: a working subset of Git written from scratch in C11, with its own SHA-256.">
 <meta property="og:title" content="Projects — Dinu Georgian Sebastian">
 <meta property="og:description" content="GreenHouse Monitor: sensors → Raspberry Pi 5 → PostgreSQL → Flask dashboard, TFT, Telegram alerts. mygit: a minimal Git in C11, no dependencies.">
 <meta property="og:type" content="website">
@@ -17,6 +18,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="bg-fx" aria-hidden="true"><span class="glow g1"></span><span class="glow g2"></span></div>
 
 <!-- ── SVG icon sprite ── -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -44,7 +46,8 @@
       <span class="brand-tick" aria-hidden="true"></span>
       DINU GEORGIAN <em>SEBASTIAN</em>
     </a>
-    <nav class="nav" aria-label="Pages">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Pages">
       <a href="index.html">Overview</a>
       <a href="projects.html" class="active" aria-current="page">Projects</a>
       <a href="side-jobs.html">Side jobs</a>
@@ -53,21 +56,24 @@
       </button>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
 
 <div class="wrap" id="top">
 
   <!-- ── Masthead ── -->
   <section class="masthead">
-    <div class="avail"><span class="avail-dot"></span> two builds · documented properly</div>
+    <div class="avail"><span class="avail-dot"></span> three builds · documented properly</div>
     <h1>Projects</h1>
     <p class="role">
-      Two projects from opposite ends of the stack. <strong>GreenHouse Monitor</strong> —
-      sensors, database, backend, dashboard and alerting, running 24/7 as Linux services.
-      <strong>mygit</strong> — a working subset of Git in C11, no libraries, down to a
-      hand-written SHA-256.
+      Three projects, all built and documented by me. <strong>deepscan</strong>: a
+      file-forensics scanner that finds what's hidden inside files.
+      <strong>GreenHouse Monitor</strong>: sensors, database, backend, dashboard and alerting,
+      running 24/7 as Linux services. <strong>mygit</strong>: a working subset of Git in C11,
+      no libraries, down to a hand-written SHA-256.
     </p>
     <div class="mast-meta">
+      <span><a href="#deepscan">deepscan</a></span>
       <span><a href="#greenhouse">GreenHouse Monitor</a></span>
       <span><a href="#mygit">mygit</a></span>
     </div>
@@ -75,6 +81,61 @@
 
   <div class="cv-grid" style="grid-template-columns: 1fr;">
     <main class="main">
+
+      <!-- ── deepscan ── -->
+      <section class="cv-section reveal" id="deepscan">
+        <div class="sec-head"><h2>deepscan</h2><div class="rule"></div></div>
+
+        <div class="project-panel">
+          <div class="project-head">
+            <h3>deep<span>scan</span></h3>
+            <span class="project-kicker">security tool · python · stdlib only</span>
+          </div>
+
+          <p class="desc">
+            A terminal tool that inspects files in depth for <strong>hidden, embedded or misleading
+            content</strong> and summarises what it found, ranked by severity. It reads each file
+            <strong>without opening or running it</strong>. One Python file, standard library only.
+            Every file gets a verdict: <code>SUSPICIOUS</code>, <code>REVIEW</code>,
+            <code>minor notes</code> or <code>clean</code>, and the exit code (0 / 1 / 2) makes it
+            usable in scripts and pipelines.
+          </p>
+
+          <div class="stats">
+            <span class="stat"><b>9</b> check areas</span>
+            <span class="stat"><b>0</b> dependencies</span>
+            <span class="stat"><b>HTML · JSON</b> reports</span>
+            <span class="stat"><b>23</b> harmless test samples</span>
+            <span class="stat"><b>VirusTotal</b> hash lookup (opt-in)</span>
+          </div>
+
+          <div class="term" role="img" aria-label="Example deepscan commands">
+            <div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="p">$</span> python3 deepscan.py suspicious.pdf          <span class="c"># one file</span>
+<span class="p">$</span> python3 deepscan.py ~/Downloads -s medium   <span class="c"># a folder, hide low-level notes</span>
+<span class="p">$</span> python3 deepscan.py folder --html report.html
+<span class="p">$</span> python3 deepscan.py photo.png --extract found/   <span class="c"># save what was hidden</span></pre>
+          </div>
+
+          <div class="project-foot">
+            <a class="btn-ghost" href="https://github.com/SebastianGeorgian/deepscan" target="_blank" rel="noopener">Source on GitHub <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="cv-section reveal">
+        <div class="sec-head"><h2>What deepscan checks</h2><div class="rule"></div></div>
+        <article class="entry">
+          <ul>
+            <li><strong>Identity:</strong> the real type from the bytes vs. the extension, double extensions, right-to-left filename tricks.</li>
+            <li><strong>Hidden data:</strong> bytes appended after a file's real end, files embedded in other files, base64/hex-encoded executables.</li>
+            <li><strong>Steganography:</strong> text or file headers in pixel least-significant bits (PNG, BMP), chi-square test for encrypted LSB payloads, whitespace and zero-width text stego.</li>
+            <li><strong>Active content:</strong> Office macros, remote templates, hidden sheets, PDF JavaScript and auto-actions, zip-slip paths, executables disguised inside archives.</li>
+            <li><strong>Strings &amp; text tricks:</strong> URLs, IPs, private keys and tokens, downloader commands; invisible Unicode tags, bidi overrides, homoglyphs, terminal escapes.</li>
+            <li><strong>Metadata, hashes &amp; entropy:</strong> EXIF/GPS, XMP, Office author fields; MD5/SHA-1/SHA-256; per-block entropy to spot encrypted or packed regions.</li>
+          </ul>
+        </article>
+      </section>
 
       <!-- ── The panel ── -->
       <section class="cv-section reveal" id="greenhouse">
@@ -516,7 +577,7 @@
 
 <footer>
   <div class="foot-inner">
-    <span>© <span id="year">2026</span> Dinu Georgian Sebastian</span>
+    <span>© <span id="year">2026</span> Dinu Georgian Sebastian · Cyber Security Engineer (OT)</span>
     <span>hand-coded · html / css / js · no frameworks</span>
   </div>
 </footer>
