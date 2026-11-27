@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Projects — Dinu Georgian Sebastian</title>
-<meta name="description" content="Projects by Dinu Georgian Sebastian — GreenHouse Monitor: six sensor types on a Raspberry Pi 5 with PostgreSQL, a Flask dashboard and Telegram alerts, running 24/7. mygit: a working subset of Git written from scratch in C11, with its own SHA-256.">
+<meta name="description" content="Projects by Dinu Georgian Sebastian — GreenHouse Monitor: six sensor types on a Raspberry Pi 5 with PostgreSQL, a Flask dashboard and Telegram alerts, running 24/7. mygit: a working subset of Git written from scratch in C11, with its own SHA-256. deepscan: a tool that finds hidden, embedded or misleading content in files.">
 <meta property="og:title" content="Projects — Dinu Georgian Sebastian">
-<meta property="og:description" content="GreenHouse Monitor: sensors → Raspberry Pi 5 → PostgreSQL → Flask dashboard, TFT, Telegram alerts. mygit: a minimal Git in C11, no dependencies.">
+<meta property="og:description" content="GreenHouse Monitor: sensors → Raspberry Pi 5 → PostgreSQL → Flask dashboard, TFT, Telegram alerts. mygit: a minimal Git in C11, no dependencies. deepscan: finds what's hidden inside files.">
 <meta property="og:type" content="website">
 
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -59,17 +59,19 @@
 
   <!-- ── Masthead ── -->
   <section class="masthead">
-    <div class="avail"><span class="avail-dot"></span> two builds · documented properly</div>
+    <div class="avail"><span class="avail-dot"></span> three builds · documented properly</div>
     <h1>Projects</h1>
     <p class="role">
-      Two projects from opposite ends of the stack. <strong>GreenHouse Monitor</strong> —
+      Three projects from different ends of the stack. <strong>GreenHouse Monitor</strong> —
       sensors, database, backend, dashboard and alerting, running 24/7 as Linux services.
       <strong>mygit</strong> — a working subset of Git in C11, no libraries, down to a
-      hand-written SHA-256.
+      hand-written SHA-256. <strong>deepscan</strong> — a security tool that finds what's
+      hidden inside files.
     </p>
     <div class="mast-meta">
       <span><a href="#greenhouse">GreenHouse Monitor</a></span>
       <span><a href="#mygit">mygit</a></span>
+      <span><a href="#deepscan">deepscan</a></span>
     </div>
   </section>
 
@@ -162,7 +164,7 @@
           </figure>
 
           <div class="project-foot">
-            <a class="btn-ghost" href="https://github.com/SebastianGeorgian/GreenHouseMD" target="_blank" rel="noopener" title="Repo link coming — points to the profile for now">Source on GitHub <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            <a class="btn-ghost" href="https://github.com/SebastianGeorgian/GreenHouseMD" target="_blank" rel="noopener">Source on GitHub <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
             <span class="note">FIG. 01 — same system, in detail below</span>
           </div>
         </div>
@@ -366,8 +368,7 @@
           </figure>
 
           <div class="project-foot">
-            <!-- TODO: replace with the real repo URL once it's pushed -->
-            <a class="btn-ghost" href="https://github.com/SebastianGeorgian/mygit" target="_blank" rel="noopener" title="Repo link coming — points to the profile for now">Source on GitHub <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            <a class="btn-ghost" href="https://github.com/SebastianGeorgian/mygit" target="_blank" rel="noopener">Source on GitHub <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
             <span class="note">FIG. 02 — the model, in detail below</span>
           </div>
         </div>
@@ -494,6 +495,183 @@
             <li><strong>zlib compression</strong> for objects, which are currently stored raw — the project's first external dependency, and a clear space/CPU trade-off.</li>
             <li><strong>merge</strong> — commits with two parents, finding the common ancestor in the DAG, three-way conflict detection. What turns a mini-Git into a Git.</li>
             <li><strong>.mygitignore</strong> and <code style="font-family:var(--font-mono);font-size:13px;color:var(--brass);">cat-file</code> — small, and the natural next commits.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- ══════════════════ PROJECT 3: deepscan ══════════════════ -->
+
+      <section class="cv-section reveal" id="deepscan">
+        <div class="sec-head"><h2>deepscan</h2><div class="rule"></div></div>
+
+        <div class="project-panel">
+          <div class="project-head">
+            <h3>deepscan <span>— what's hiding in this file?</span></h3>
+            <span class="project-kicker">security tooling · Python · standard library only</span>
+          </div>
+
+          <p class="desc">
+            A terminal tool that inspects files in depth for <strong>hidden, embedded or
+            misleading content</strong> and ranks what it finds by severity. It never opens or
+            runs the file — it reads the bytes. It catches the tricks used to smuggle data
+            past a quick look: a ZIP glued after a photo, a message in pixel bits, an Office macro,
+            a <strong>right-to-left filename</strong> that makes <code style="font-family:var(--font-mono);font-size:13px;color:var(--brass);">exe</code>
+            look like <code style="font-family:var(--font-mono);font-size:13px;color:var(--brass);">pdf</code>,
+            invisible Unicode characters, or terminal escape sequences.
+          </p>
+
+          <div class="stats">
+            <span class="stat"><b>9</b> check areas</span>
+            <span class="stat"><b>~2k</b> lines of Python</span>
+            <span class="stat"><b>0</b> dependencies</span>
+            <span class="stat"><b>23</b> harmless test samples</span>
+            <span class="stat"><b>4</b> output modes</span>
+          </div>
+
+          <figure class="figure" role="img" aria-label="Pipeline: files or folders are identified by their real type and hashed, then passed through seven analysers (metadata, hidden data, steganography, active content, strings, text tricks, entropy); findings are ranked by severity and reported in the terminal, as an HTML report, as JSON, or by extracting the hidden payloads.">
+            <svg class="diagram" viewBox="0 0 760 240" xmlns="http://www.w3.org/2000/svg">
+              <path class="tick" d="M6 18 V6 H18"/>
+              <path class="tick" d="M742 6 H754 V18"/>
+              <path class="tick" d="M6 222 V234 H18"/>
+              <path class="tick" d="M742 234 H754 V222"/>
+
+              <text x="14" y="24" class="t-tag">INPUT</text>
+              <rect x="14" y="98" width="112" height="60" class="node"/>
+              <text x="26" y="122" class="t-title">FILES</text>
+              <text x="26" y="140" class="t-sub">or folders</text>
+
+              <path class="flow" d="M126 128 C 140 128, 146 128, 160 128"/>
+
+              <text x="162" y="24" class="t-tag">IDENTIFY</text>
+              <rect x="160" y="78" width="136" height="100" class="node node-hi"/>
+              <circle cx="176" cy="94" r="3.5" class="pin"/>
+              <text x="186" y="98" class="t-title">REAL TYPE</text>
+              <text x="172" y="120" class="t-sub">magic bytes vs ext</text>
+              <text x="172" y="136" class="t-sub">MD5 · SHA-1 · SHA-256</text>
+              <text x="172" y="152" class="t-sub">never executed</text>
+
+              <path class="flow" d="M296 128 C 314 128, 312 45,  330 45"/>
+              <path class="flow" d="M296 128 C 314 128, 312 71,  330 71"/>
+              <path class="flow" d="M296 128 C 314 128, 312 97,  330 97"/>
+              <path class="flow" d="M296 128 C 314 128, 312 123, 330 123"/>
+              <path class="flow" d="M296 128 C 314 128, 312 149, 330 149"/>
+              <path class="flow" d="M296 128 C 314 128, 312 175, 330 175"/>
+              <path class="flow" d="M296 128 C 314 128, 312 201, 330 201"/>
+
+              <text x="332" y="24" class="t-tag">ANALYSE</text>
+              <rect x="330" y="34"  width="150" height="22" class="node"/><text x="342" y="49"  class="t-title">METADATA</text>
+              <rect x="330" y="60"  width="150" height="22" class="node"/><text x="342" y="75"  class="t-title">HIDDEN DATA</text>
+              <rect x="330" y="86"  width="150" height="22" class="node"/><text x="342" y="101" class="t-title">STEGANOGRAPHY</text>
+              <rect x="330" y="112" width="150" height="22" class="node"/><text x="342" y="127" class="t-title">ACTIVE CONTENT</text>
+              <rect x="330" y="138" width="150" height="22" class="node"/><text x="342" y="153" class="t-title">STRINGS</text>
+              <rect x="330" y="164" width="150" height="22" class="node"/><text x="342" y="179" class="t-title">TEXT TRICKS</text>
+              <rect x="330" y="190" width="150" height="22" class="node"/><text x="342" y="205" class="t-title">ENTROPY</text>
+
+              <path class="flow" d="M480 45  C 498 45,  498 128, 516 128"/>
+              <path class="flow" d="M480 123 C 498 123, 498 128, 516 128"/>
+              <path class="flow" d="M480 201 C 498 201, 498 128, 516 128"/>
+
+              <text x="518" y="24" class="t-tag">RANK</text>
+              <rect x="516" y="88" width="110" height="80" class="node node-hi"/>
+              <text x="528" y="108" class="t-title">SEVERITY</text>
+              <text x="528" y="128" class="t-sub">high · medium</text>
+              <text x="528" y="144" class="t-sub">low · clean</text>
+              <text x="528" y="160" class="t-sub">exit 0 / 1 / 2</text>
+
+              <path class="flow" d="M626 128 C 637 128, 637 52,  648 52"/>
+              <path class="flow" d="M626 128 C 637 128, 637 100, 648 100"/>
+              <path class="flow" d="M626 128 C 637 128, 637 148, 648 148"/>
+              <path class="flow" d="M626 128 C 637 128, 637 196, 648 196"/>
+
+              <text x="650" y="24" class="t-tag">OUT</text>
+              <rect x="648" y="34"  width="100" height="36" class="node"/>
+              <text x="658" y="50" class="t-title">TERMINAL</text><text x="658" y="63" class="t-sub">colour report</text>
+              <rect x="648" y="82"  width="100" height="36" class="node"/>
+              <text x="658" y="98" class="t-title">HTML</text><text x="658" y="111" class="t-sub">self-contained</text>
+              <rect x="648" y="130" width="100" height="36" class="node"/>
+              <text x="658" y="146" class="t-title">JSON</text><text x="658" y="159" class="t-sub">full results</text>
+              <rect x="648" y="178" width="100" height="36" class="node"/>
+              <text x="658" y="194" class="t-title">EXTRACT</text><text x="658" y="207" class="t-sub">hidden payloads</text>
+            </svg>
+            <figcaption class="figcaption">
+              <span><b>FIG. 03</b> — scan pipeline</span>
+              <span>read-only · one file · standard library only</span>
+            </figcaption>
+          </figure>
+
+          <div class="project-foot">
+            <a class="btn-ghost" href="https://github.com/SebastianGeorgian/deepscan" target="_blank" rel="noopener">Source on GitHub <svg class="icon icon-sm"><use href="#i-arrow"/></svg></a>
+            <span class="note">FIG. 03 — what each stage looks for, below</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── What it looks for ── -->
+      <section class="cv-section reveal">
+        <div class="sec-head"><h2>What it looks for</h2><div class="rule"></div></div>
+        <div class="profile">
+          <p>
+            Every scan starts with <strong>identity</strong>: the real file type comes from the
+            bytes, not the extension, so a program renamed to <code style="font-family:var(--font-mono);font-size:13px;color:var(--brass);">.jpg</code>
+            or a double extension like <code style="font-family:var(--font-mono);font-size:13px;color:var(--brass);">invoice.pdf.exe</code>
+            is caught before anything else. From there, the analysers look at
+            <strong>metadata</strong> (EXIF including GPS, XMP, PDF and Office author fields),
+            <strong>hidden data</strong> (bytes after a file's real end, files embedded in files,
+            base64-encoded executables) and <strong>active content</strong> (Office macros, remote
+            templates, PDF JavaScript, zip-slip paths).
+          </p>
+          <p>
+            The less obvious checks are the interesting ones. <strong>Steganography</strong>:
+            text or file headers in the least-significant bits of PNG and BMP pixels, plus a
+            <strong>chi-square test</strong> that flags pixel bits too evenly distributed to be a
+            natural image — the statistical fingerprint of an encrypted payload.
+            <strong>Text tricks</strong>: invisible Unicode tag characters, bidirectional
+            overrides, homoglyphs, and terminal escape sequences that could rewrite your screen
+            when the file is printed with <code style="font-family:var(--font-mono);font-size:13px;color:var(--brass);">cat</code>.
+          </p>
+        </div>
+        <div class="tags" style="margin-top:6px;">
+          <span class="tag hi">file-type detection</span><span class="tag">EXIF / XMP</span>
+          <span class="tag hi">LSB steganography</span><span class="tag">chi-square test</span>
+          <span class="tag">Office &amp; PDF active content</span><span class="tag">Unicode tricks</span>
+          <span class="tag">entropy analysis</span>
+        </div>
+      </section>
+
+      <!-- ── Design ── -->
+      <section class="cv-section reveal">
+        <div class="sec-head"><h2>Built to be trusted</h2><div class="rule"></div></div>
+        <div class="profile">
+          <p>
+            A tool that inspects suspicious files must not become the way in. deepscan only
+            <strong>reads</strong>: nothing is opened in another program, nothing is executed,
+            and it is a single Python file with <strong>no third-party packages</strong> to audit.
+            The optional VirusTotal lookup sends <strong>only the SHA-256</strong>, never the file.
+          </p>
+          <p>
+            Each file gets one verdict — <em>suspicious</em>, <em>review</em>,
+            <em>minor notes</em> or <em>clean</em> — and the exit status mirrors it, so it drops
+            straight into scripts. The repo ships a generator for <strong>23 harmless
+            samples</strong>, each hiding exactly one trick, so every check can be demonstrated
+            and tested. The README states the limits just as plainly: a <em>clean</em> verdict
+            means none of the checks fired, not that a file is safe.
+          </p>
+        </div>
+        <div class="tags" style="margin-top:6px;">
+          <span class="tag hi">read-only by design</span><span class="tag">zero dependencies</span>
+          <span class="tag">script-friendly exit codes</span><span class="tag">HTML &amp; JSON reports</span>
+          <span class="tag">reproducible test samples</span>
+        </div>
+      </section>
+
+      <!-- ── Next ── -->
+      <section class="cv-section reveal">
+        <div class="sec-head"><h2>Where it goes next</h2><div class="rule"></div></div>
+        <article class="entry">
+          <ul>
+            <li><strong>JPEG steganography</strong> (steghide, outguess, F5): these hide data in DCT coefficients, not pixels, and need a different statistical test.</li>
+            <li><strong>Macro decompilation</strong> — today it flags that a macro exists; reading the VBA itself would show what it does.</li>
+            <li><strong>YARA rules</strong>, so known-bad patterns can be added as data instead of code.</li>
           </ul>
         </article>
       </section>
