@@ -8,7 +8,7 @@
 <title>Dinu Georgian Sebastian — Cyber Security Engineer (OT / SCADA)</title>
 <meta name="description" content="Dinu Georgian Sebastian — Cyber Security Engineer at RAJA SA, Constanța, specialised in OT / SCADA security for water infrastructure. CrowdStrike Falcon, OT asset visibility, Zabbix monitoring, Purdue model and IEC 62443.">
 <meta property="og:title" content="Dinu Georgian Sebastian — Cyber Security Engineer (OT)">
-<meta property="og:description" content="Defending water-utility OT / SCADA at RAJA SA: CrowdStrike Falcon, OT asset visibility, monitoring, segmentation. Builder of deepscan, mygit and GreenHouse Monitor.">
+<meta property="og:description" content="Defending water-utility OT / SCADA at RAJA SA: CrowdStrike Falcon, OT asset visibility, monitoring, segmentation. Builder of deepscan, geybix, mygit and GreenHouse Monitor.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/photo.jpg">
 
@@ -114,7 +114,7 @@
     <div class="kpi" role="listitem"><div class="num"><span data-count="24">24</span><span class="u">/7</span></div><div class="lbl">critical water infrastructure under watch</div></div>
     <div class="kpi" role="listitem"><div class="num"><span data-count="4">4</span></div><div class="lbl">CrowdStrike Falcon modules in daily use</div></div>
     <div class="kpi" role="listitem"><div class="num"><span data-count="5">5</span><span class="u">+</span></div><div class="lbl">industrial protocols: Modbus, DNP3, IEC 104, OPC UA, EtherNet/IP</div></div>
-    <div class="kpi" role="listitem"><div class="num"><span data-count="3">3</span></div><div class="lbl">own tools built and published on GitHub</div></div>
+    <div class="kpi" role="listitem"><div class="num"><span data-count="4">4</span></div><div class="lbl">own tools built and published on GitHub</div></div>
   </div>
 
   <main id="main">
@@ -262,6 +262,7 @@
         </div>
         <div class="tool-list">
           <a class="tool-item" href="https://github.com/SebastianGeorgian/deepscan" target="_blank" rel="noopener"><div><b>deepscan</b><span>file forensics: stego, macros, hidden data</span></div><svg class="icon-sm"><use href="#i-arrow"/></svg></a>
+          <a class="tool-item" href="https://github.com/SebastianGeorgian/geybix" target="_blank" rel="noopener"><div><b>geybix</b><span>suspect-metadata triage: hashes, EXIF/GPS, IOCs</span></div><svg class="icon-sm"><use href="#i-arrow"/></svg></a>
           <a class="tool-item" href="https://github.com/SebastianGeorgian/mygit" target="_blank" rel="noopener"><div><b>mygit</b><span>Git in C11, own SHA-256</span></div><svg class="icon-sm"><use href="#i-arrow"/></svg></a>
           <a class="tool-item" href="https://github.com/SebastianGeorgian/GreenHouseMD" target="_blank" rel="noopener"><div><b>GreenHouse Monitor</b><span>IoT sensors → dashboard → alerts</span></div><svg class="icon-sm"><use href="#i-arrow"/></svg></a>
         </div>
@@ -322,7 +323,7 @@
           <div class="meta">Constanța · remote · side work</div>
           <ul class="bullets">
             <li>Independent software work: Python tooling, Linux services and full-stack <strong>IoT monitoring</strong> builds.</li>
-            <li>Built and published security and systems tools, including <strong>deepscan</strong>, a file-forensics scanner.</li>
+            <li>Built and published security and systems tools, including <strong>deepscan</strong> (file forensics) and <strong>geybix</strong> (suspect-metadata triage).</li>
           </ul>
         </article>
       </div>
@@ -394,6 +395,25 @@
 
       <article class="card lift proj reveal" style="--i:1">
         <div class="top">
+          <span class="ic"><svg class="icon"><use href="#i-eye"/></svg></span>
+          <span class="kind sec">triage tool</span>
+        </div>
+        <h3>geybix</h3>
+        <p>Static <strong>incident-triage</strong> tool: one report per file with filesystem data, hashes,
+        EXIF/GPS, PDF and Office metadata, PE/ELF/LNK headers and network indicators, scored by severity.
+        <strong>Never executes the file</strong>; JSON output for scripts and SIEM.</p>
+        <div class="stats">
+          <span class="stat"><b>1</b> file · stdlib only</span>
+          <span class="stat"><b>12+</b> file formats</span>
+          <span class="stat"><b>JSON</b> output</span>
+        </div>
+        <div class="links">
+          <a class="btn-ghost" href="https://github.com/SebastianGeorgian/geybix" target="_blank" rel="noopener"><svg class="icon-sm"><use href="#i-git"/></svg> Source</a>
+        </div>
+      </article>
+
+      <article class="card lift proj reveal" style="--i:2">
+        <div class="top">
           <span class="ic"><svg class="icon"><use href="#i-leaf"/></svg></span>
           <span class="kind">IoT · thesis</span>
         </div>
@@ -411,7 +431,7 @@
         </div>
       </article>
 
-      <article class="card lift proj reveal" style="--i:2">
+      <article class="card lift proj reveal" style="--i:3">
         <div class="top">
           <span class="ic"><svg class="icon"><use href="#i-git"/></svg></span>
           <span class="kind">systems · C11</span>

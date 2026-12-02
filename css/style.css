@@ -460,7 +460,7 @@ code { font-family: var(--font-mono); font-size: .92em; color: var(--accent); }
 .side-note a:hover { color: var(--accent); border-color: var(--accent); }
 
 /* ── Project cards ────────────────────────── */
-.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .proj { display: flex; flex-direction: column; }
 .proj .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 18px; }
 .proj .ic { width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-line); }
@@ -634,8 +634,6 @@ body { animation: page-in .6s var(--ease) both; }
 ═══════════════════════════════════════════════ */
 @media (max-width: 1100px) {
   .skills { grid-template-columns: repeat(2, 1fr); }
-  .projects { grid-template-columns: repeat(2, 1fr); }
-  .projects .proj:first-child { grid-column: span 2; }
 }
 @media (max-width: 900px) {
   .nav-toggle { display: inline-flex; }
@@ -675,7 +673,7 @@ body { animation: page-in .6s var(--ease) both; }
   .section { padding: 44px 0 16px; }
   .section-head { margin-bottom: 22px; }
   .skills, .projects { grid-template-columns: 1fr; }
-  .skill-card.feature, .projects .proj:first-child { grid-column: auto; }
+  .skill-card.feature { grid-column: auto; }
   .modules { grid-template-columns: 1fr; }
   .card { padding: 20px 18px; }
   .role-card { padding: 0; }
@@ -735,7 +733,6 @@ body { animation: page-in .6s var(--ease) both; }
   .timeline .tl-fill { transform: scaleY(1); box-shadow: none; }
   .skills, .projects { grid-template-columns: 1fr 1fr; gap: 8px; }
   .skill-card.feature { grid-column: span 2; background: #fff; }
-  .projects .proj:first-child { grid-column: auto; }
   .figure { background: #fff; }
   a { color: var(--text); }
 }
